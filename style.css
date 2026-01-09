@@ -1,0 +1,209 @@
+:root {
+  --cor-primaria: #1e293b;
+  --cor-secundaria: #2563eb;
+  --cor-cliques: #f59e0b;
+
+  --cor-texto: #0f172a;
+  --cor-texto-suave: #475569;
+
+  --cor-fundo: #ffffff;
+  --cor-fundo-secundario: #f8fafc;
+
+  --cor-sucesso: #16a34a;
+  --cor-erro: #dc2626;
+  --fonte-principal: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:linear-gradient(to top, #0a1c43, #f8fafc);
+    font-family: var(--fonte-principal);
+}
+
+header{
+    min-height: 540px;
+}
+
+/*CABEÇA*/
+.menu-principal ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.menu-principal li{
+    border-right: 1px solid var(--cor-fundo);
+}
+
+.menu-principal li:last-child{
+    border-right: none;
+}
+
+.menu-item{
+    flex: 1;
+    margin: 5px;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-item a{
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px;
+    font-size: 15px;
+    color: var(--cor-cliques);
+    transition: 0.3s;
+}
+
+.menu-item ul:hover{
+    color: var(--cor-sucesso);
+}
+
+.menu-item a:hover{
+    color: var(--cor-fundo-secundario);
+    font-size: 17px;
+}
+
+/*--------------*/
+
+
+.menu{
+    margin: 35px 20px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.menu h1{
+    font-size: 60px;
+    color: var(--cor-texto); 
+}
+
+.menu p{
+    font-size: 20px;
+    color: var(--cor-texto-suave);  
+}
+
+
+
+#cta{
+    margin: 30px 0px;
+}
+
+#cta p{
+    margin: 15px 0;
+}
+ 
+.cta-link{
+    font-size: 29px;
+    color: var(--cor-primaria);
+    padding: 5px;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.cta-link:hover{
+    font-size: 35px;
+    color:var(--cor-sucesso);
+    transform: translateY(-4px);
+}
+
+/*MEIO*/
+
+.container-main{
+    margin: 35px 20px;
+    padding: 20px;
+}
+
+.container-main section{
+    margin: 30px 0px;
+}
+
+.container-main h2{
+    color: var(--cor-texto);
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.container-main p{
+    color: var(--cor-texto-suave);
+    font-size: 25px;
+    max-width: 800px;
+}
+
+.menu-sec ul{
+    margin: 10px 0;
+    text-decoration: none;
+    list-style: none;
+    margin-bottom: 150px;
+}
+
+.menu-sec li{
+    font-size: 23px;
+    color: var(--cor-fundo-secundario);
+    margin: 10px 0;
+    border: 1px solid var(--cor-primaria);
+    border-radius: 30px;
+    background-color: var(--cor-primaria);
+    transition: 0.3s;
+    max-width: 400px;
+    padding: 10px;
+}
+
+.menu-sec li:hover{
+    color: #f59e0b;
+    font-size: 25px;
+}
+
+#inicio p{
+    margin-bottom: 250px;
+}
+
+#funcionalidades h2{
+    margin-bottom: 100px;
+}
+ /*----------*/
+
+ #beneficios h3{
+    color: var(--cor-texto);
+    margin: 20px 0;
+    font-size: 24px;
+ }
+
+ .bene-images{
+    max-width: 300px;
+    max-height: 300px;
+ }
+
+ /*RODAPE*/
+
+.about{
+    margin-top: 90px;
+}
+
+ .footer{
+    text-align: center;
+    background-color: var(--cor-texto);
+    line-height: 2.0;
+    padding: 15px 0;
+    margin-top: 60px;
+    text-decoration: none;
+ }
+
+ .footer p{
+    color: var(--cor-fundo-secundario);
+    text-decoration: none;
+    font-weight: bold;
+ }
+

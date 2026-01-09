@@ -1,0 +1,138 @@
+@import url("https://fonts.googleleapis.com/css2?family=Popins:whgt@300;400;500;600;700;800;900&display=swap");
+
+:root {
+  --cor-primaria: #1e293b;
+  --cor-secundaria: #2563eb;
+  --cor-cliques: #f59e0b;
+
+  --cor-texto: #0f172a;
+  --cor-texto-suave: #475569;
+
+  --cor-fundo: #ffffff;
+  --cor-fundo-secundario: #f8fafc;
+
+  --cor-sucesso: #16a34a;
+  --cor-erro: #dc2626;
+  --fonte-principal: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(./images/generico01.jpg);
+    background-repeat: no-repeat;  
+    background-size: cover;
+    background-position: center;
+    max-height: 900px;
+}
+
+.caixa{
+    width: 450px;
+    border: 2px solid rgb(191, 188, 191);
+    background: transparent;
+    color: rgb(255, 255, 255);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 40px 30px;
+}
+
+.caixa h1{
+    font-size: 40px;
+    text-align: center;
+}
+
+.caixa .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 1px solid white;
+    border-radius: 30px;
+    font-size: 16px;
+    padding: 20px 45px 20px 20px;
+    color: #fff;
+}
+
+.input-box input::placeholder{
+    color: #ffffff;
+}
+
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.caixa .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input{
+    accent-color: #fff;
+    margin-right: 3px;
+}
+
+.remember-forgot a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.caixa .button{
+    width: 100%;
+    height: 40px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 12px black;
+    cursor: pointer;
+    font-size: 16px;
+    color: rgb(21, 8, 42);
+    font-weight: 600;
+}
+
+.caixa .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 600px){
+    .caixa{
+        padding: 10px 10px;
+    }
+}
